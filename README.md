@@ -1,4 +1,5 @@
 # PromptShield 🛡️
+![CI](https://github.com/realMNohgee/promptshield/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Deterministic prompt injection & jailbreak detector.** Scans user input for injection patterns, role-switching, encoded payloads, and known jailbreak signatures BEFORE an agent sees it. No LLM needed — can't be socially engineered.
 
